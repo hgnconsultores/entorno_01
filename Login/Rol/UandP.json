@@ -1,0 +1,37 @@
+[
+    {
+        "ID": "65c773822268a",
+        "Nombre_de_usuario": "Santos_Marquez",
+        "Contrasena": "123456",
+        "Rol": "Administrador",
+        "Nivel_de_Permiso": "1"
+    },
+    {
+        "ID": "65c773222268a",
+        "Nombre_de_usuario": "Admin",
+        "Contrasena": "123456",
+        "Rol": "Administrador",
+        "Nivel_de_Permiso": "1"
+    },
+    {
+        "ID": "65d32c3f96197",
+        "Nombre_de_usuario": "Auditor",
+        "Contrasena": "123456",
+        "Rol": "Auditor",
+        "Nivel_de_Permiso": "1"
+    },
+    {
+        "ID": "65d348e92f5f6",
+        "Nombre_de_usuario": "Consultor",
+        "Contrasena": "123456",
+        "Rol": "Consultor",
+        "Nivel_de_Permiso": "1"
+    },
+    {
+        "ID": "65d349c8d36e9",
+        "Nombre_de_usuario": "Editor",
+        "Contrasena": "123456",
+        "Rol": "Editor",
+        "Nivel_de_Permiso": "1"
+    }
+]

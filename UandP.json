@@ -1,0 +1,23 @@
+[
+    {
+        "ID": "65d32af0919b9",
+        "Nombre_de_usuario": "juan",
+        "Contrasena": "123456",
+        "Rol": "Auditor",
+        "Nivel_de_Permiso": "1"
+    },
+    {
+        "ID": "65d32b3ed3075",
+        "Nombre_de_usuario": "Juan",
+        "Contrasena": "123456",
+        "Rol": "Auditor",
+        "Nivel_de_Permiso": "1"
+    },
+    {
+        "ID": "65d32be0775df",
+        "Nombre_de_usuario": "Juan",
+        "Contrasena": "123456",
+        "Rol": "Auditor",
+        "Nivel_de_Permiso": "1"
+    }
+]

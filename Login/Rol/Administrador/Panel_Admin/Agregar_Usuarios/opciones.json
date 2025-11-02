@@ -1,0 +1,18 @@
+[
+    {
+        "valor": "Administrador",
+        "texto": "Administrador"
+    },
+    {
+        "valor": "Auditor",
+        "texto": "Auditor"
+    },
+    {
+        "valor": "Consultor",
+        "texto": "Consultor"
+    },
+    {
+        "valor": "Editor",
+        "texto": "Editor"
+    }
+]

@@ -1,0 +1,159 @@
+{
+  "settings": {
+    "name": "Site 2024-01-11 17:10",
+    "currentPage": "index.html",
+    "theme": {
+      "name": "startm5",
+      "title": "StartM5",
+      "titlePreset": "StartM5",
+      "styling": {
+        "primaryColor": "#9fe870",
+        "secondaryColor": "#ffd7ef",
+        "successColor": "#3a341c",
+        "infoColor": "#320707",
+        "warningColor": "#a0e2e1",
+        "dangerColor": "#ffea64",
+        "mainFont": "Inter Tight",
+        "display1Font": "Inter Tight",
+        "display1Size": 5,
+        "display2Font": "Inter Tight",
+        "display2Size": 4,
+        "display5Font": "Inter Tight",
+        "display5Size": 2,
+        "display7Font": "Inter Tight",
+        "display7Size": 1.4,
+        "display4Font": "Inter Tight",
+        "display4Size": 1.4,
+        "isRoundedImages": true,
+        "isRoundedButtons": true,
+        "isLargeButtons": true,
+        "isGhostButtonBorder": true,
+        "underlinedLinks": false,
+        "isAnimatedOnScroll": false,
+        "isScrollToTopButton": false
+      },
+      "additionalSetColors": []
+    },
+    "path": "@PROJECT_PATH@",
+    "versionFirst": "5.9.11",
+    "siteFonts": [
+      {
+        "css": "'Inter Tight', sans-serif",
+        "name": "Inter Tight",
+        "url": "https://fonts.googleapis.com/css?family=Inter+Tight:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i"
+      }
+    ],
+    "imageResize": true,
+    "uniqCompNum": 27,
+    "versionPublish": "5.9.11",
+    "screenshot": "screenshot.png"
+  },
+  "pages": {
+    "index.html": {
+      "settings": {
+        "main": true,
+        "title": "Home",
+        "meta_descr": "",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "#loading-center-preloader": {
+              "width": "100%",
+              "height": "100vh",
+              "position": "relative",
+              "background-color": "@preBgcolor"
+            },
+            "#loading-center-absolute": {
+              "position": "absolute",
+              "left": "50%",
+              "top": "40%"
+            },
+            ".dentaura-preloader-cover": {
+              "position": "relative",
+              "margin": "0px 0px 0px -90px",
+              "width": "180px",
+              "height": "180px",
+              "text-align": "center",
+              "font-size": "10px"
+            },
+            ".dentaura-logo-preloader": {
+              "position": "relative",
+              "left": "0px",
+              "border-radius": "(@borderRadius * 1%)",
+              "max-width": "120px",
+              "width": "100%",
+              "top": "0px"
+            },
+            "*, *::before, *::after": {
+              "box-sizing": "border-box"
+            },
+            "@keyframes rotate": {
+              "100%": {
+                "transform": "rotate(1turn)"
+              }
+            },
+            ".dentaura-logo-cover": {
+              "position": "relative",
+              "z-index": "0",
+              "width": "180px",
+              "height": "180px",
+              "border-radius": "(@preloaderborderRadius * 1%)",
+              "overflow": "hidden",
+              "padding": "30px",
+              "&::before": {
+                "content": "''",
+                "position": "absolute",
+                "z-index": "-2",
+                "left": "-50%",
+                "top": "-50%",
+                "width": "200%",
+                "height": "200%",
+                "background-color": "transparent",
+                "background-repeat": "no-repeat",
+                "background-size": "50% 50%, 50% 50%",
+                "background-position": "0 0, 100% 0, 100% 100%, 0 100%",
+                "animation": "rotate (@animSpeed * 1s) linear infinite",
+                "& when (@showLoaderborder = 'singleColor')": {
+                  "background-image": "linear-gradient(transparent, transparent), linear-gradient(@preLoadcolor, @preLoadcolor), linear-gradient(transparent, transparent), linear-gradient(@preLoadcolor, @preLoadcolor)"
+                },
+                "& when (@showLoaderborder = 'multiColor')": {
+                  "background-image": "linear-gradient(transparent, transparent), linear-gradient(@preLoadcolorone, @preLoadcolorone), linear-gradient(transparent, transparent), linear-gradient(@preLoadcolortwo, @preLoadcolortwo)"
+                }
+              },
+              "&::after": {
+                "content": "''",
+                "position": "absolute",
+                "z-index": "-1",
+                "left": "8px",
+                "top": "8px",
+                "width": "calc(100% - 8px)",
+                "height": "calc(100% - 8px)",
+                "& when (@showLoadercolor = 'transparentColor')": {
+                  "background": "@preBgcolor"
+                },
+                "& when (@showLoadercolor = 'backgroundColor')": {
+                  "background": "@logobgColor"
+                },
+                "border-radius": "(@preloaderborderRadius * 1%)"
+              }
+            }
+          },
+          "_name": "preloader14",
+          "_sourceTheme": "dentauram4",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"mbr-section\" group=\"Dentaura Preloader\" plugins=\"Dentaurapreloader\" once=\"Dentaura Preloader\">\n\n    <mbr-parameters>\n    <!-- Block parameters controls (Blue \"Gear\" panel) -->\n        <input type=\"color\" title=\"Background Color\" name=\"preBgcolor\" value=\"#000000\">\n        <select title=\"Preloader Color\" name=\"showLoaderborder\">\n            <option value=\"singleColor\" selected>Single</option>\n\t        <option value=\"multiColor\">Multi color</option>\n        </select>\n        <input type=\"color\" title=\"Preloader Color\" name=\"preLoadcolor\" value=\"#393193\" condition=\"showLoaderborder == 'singleColor' && showLoaderborder !== 'multiColor'\">\n        <input type=\"color\" title=\"Preloader Color 1\" name=\"preLoadcolorone\" value=\"#f7ed4a\" condition=\"showLoaderborder == 'multiColor' && showLoaderborder !== 'singleColor'\">\n        <input type=\"color\" title=\"Preloader Color 2\" name=\"preLoadcolortwo\" value=\"#ffffff\" condition=\"showLoaderborder == 'multiColor' && showLoaderborder !== 'singleColor'\">\n        <input type=\"range\" inline title=\"Image border round\" name=\"borderRadius\" min=\"0\" max=\"50\" step=\"1\" value=\"9\">\n        <input type=\"range\" inline title=\"Preloader border round\" name=\"preloaderborderRadius\" min=\"0\" max=\"5\" step=\"1\" value=\"5\">\n        <input type=\"range\" inline title=\"Preloader animation Speed\" name=\"animSpeed\" min=\"1\" max=\"4\" step=\"1\" value=\"2\">\n        <input type=\"checkbox\" title=\"Enable Logo\" name=\"showLogo\" checked>\n        <select title=\"Logo Background\" name=\"showLoadercolor\">\n            <option value=\"transparentColor\" selected>Transparent</option>\n\t        <option value=\"backgroundColor\">Color</option>\n        </select>\n        <input type=\"color\" title=\"Logo Background Color\" name=\"logobgColor\" value=\"#efefef\" condition=\"showLoadercolor == 'backgroundColor'\">\n    <!-- End block parameters -->\n    </mbr-parameters>\n    <!-- Dentaura Preloader -->\n        <div id=\"loading-preloader\">\n            <div id=\"loading-center-preloader\">\n                <div id=\"loading-center-absolute\">\n                    <div class=\"dentaura-preloader-cover\">\n                    <div class=\"dentaura-logo-cover\">\n<img src=\"@PROJECT_PATH@/assets/images/4-240x240.png\" class=\"dentaura-logo-preloader\" alt mbr-if=\"showLogo\">\n                        </div>\n                    </div>\n                </div>\n            </div>\n        </div>\n    <!--End of Dentaura Preloader -->\n    \n</section>",
+          "_cid": "u3f9I5C0IK",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": "Dentaura Preloader",
+          "_params": {},
+          "_anchor": "preloader14-q"
+        }
+      ]
+    }
+  }
+}
